@@ -1,4 +1,4 @@
-# Raúl García - Personal Page
+# Lidya Goitom - Personal Page
 
 A sleek, modern, and highly responsive personal portfolio page designed for developers. Built completely with raw HTML, CSS, and SVG to ensure blazing-fast load speeds, this template eliminates the need for bulky JavaScript frameworks while preserving a high-end aesthetic.
 
