@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <style>
+        .float {
+            animation: float 4s ease-in-out infinite;
+        }
+        .blink {
+            animation: blink 5s infinite;
+            transform-origin: 100px 95px;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        @keyframes blink {
+            0%, 94%, 100% { transform: scaleY(1); }
+            96%, 98% { transform: scaleY(0.1); }
+        }
+    </style>
+    
+    <!-- Base Background Circle -->
+    <circle cx="100" cy="100" r="100" fill="#050505" />
+
+    <!-- Avatar Elements -->
+    <g class="float">
+        <!-- Body / Shoulders -->
+        <path d="M30 200 Q30 145 100 145 Q170 145 170 200 Z" fill="#1e293b" />
+        
+        <!-- Inner Shirt -->
+        <path d="M80 200 L100 155 L120 200 Z" fill="#0f172a" />
+        
+        <!-- Neck -->
+        <rect x="85" y="120" width="30" height="35" rx="10" fill="#94a3b8" />
+        
+        <!-- Head -->
+        <rect x="55" y="45" width="90" height="105" rx="42" fill="#cbd5e1" />
+        
+        <!-- Hair / Fade -->
+        <path d="M55 85 Q55 35 100 35 Q145 35 145 85 Q135 45 100 45 Q65 45 55 85 Z" fill="#0f172a" />
+        <path d="M48 70 Q55 25 100 25 Q145 25 152 70 Q145 40 100 40 Q55 40 48 70 Z" fill="#1e293b" />
+
+        <!-- Ears -->
+        <circle cx="55" cy="100" r="8" fill="#94a3b8" />
+        <circle cx="145" cy="100" r="8" fill="#94a3b8" />
+
+        <!-- Mouth -->
+        <path d="M88 128 Q100 135 112 128" stroke="#64748b" stroke-width="3" fill="none" stroke-linecap="round" />
+
+        <!-- Eyes and Glasses Group (Animated Blinking) -->
+        <g class="blink">
+            <!-- Eyes -->
+            <circle cx="75" cy="95" r="5" fill="#1e293b" />
+            <circle cx="125" cy="95" r="5" fill="#1e293b" />
+            
+            <!-- Glasses Frames (Electric Blue) -->
+            <rect x="55" y="80" width="38" height="26" rx="6" fill="none" stroke="#00e5ff" stroke-width="4" />
+            <rect x="107" y="80" width="38" height="26" rx="6" fill="none" stroke="#00e5ff" stroke-width="4" />
+            
+            <!-- Glasses Bridge -->
+            <path d="M93 90 Q100 86 107 90" fill="none" stroke="#00e5ff" stroke-width="4" />
+            
+            <!-- Glasses Arms -->
+            <path d="M55 90 L42 88" fill="none" stroke="#00e5ff" stroke-width="4" stroke-linecap="round" />
+            <path d="M145 90 L158 88" fill="none" stroke="#00e5ff" stroke-width="4" stroke-linecap="round" />
+            
+            <!-- Glass Glare Effects -->
+            <path d="M60 85 L75 100" stroke="#ffffff" stroke-width="2" opacity="0.3" stroke-linecap="round" />
+            <path d="M112 85 L127 100" stroke="#ffffff" stroke-width="2" opacity="0.3" stroke-linecap="round" />
+        </g>
+    </g>
+</svg>
